@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NAPAAS — Asset, Client & Payment Platform Frontend
 
 **National Personal Assets Acquisition Scheme (NAPAAS)**
@@ -124,3 +125,7 @@ All mock data is in the `data/` folder:
 
 This is a frontend-only portfolio demo. All data shown is mock/sample data. No real client records, credentials, payment information, backend source code, database connection, or private business data are included. This application does not connect to any server, database, or third-party API.
 © 2023 NAPAAS. All rights reserved.
+=======
+# napaas-asset-payment-dashboard-demo
+NAPAAS Asset, Client &amp; Payment Platform
+>>>>>>> 8ebff78e216dc8926bdc50502e545db37f88abae
